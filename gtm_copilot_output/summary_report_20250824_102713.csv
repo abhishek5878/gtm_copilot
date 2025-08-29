@@ -1,0 +1,8 @@
+report_section,metric,value,details,recommendation
+Executive Summary,Total Leads Found,28,Across 3 focus groups,Immediate outreach recommended
+Executive Summary,Total Estimated Budget,"$126,000",Combined monthly budget across all leads,High-value opportunity pipeline
+Focus Group Analysis,Agency-First Leads,8,"Budget: $80,000/month",Prioritize Agency-First outreach
+Focus Group Analysis,SaaS-First Leads,8,"Budget: $40,000/month",Prioritize SaaS-First outreach
+Focus Group Analysis,Reddit-First Leads,12,"Budget: $6,000/month",Prioritize Reddit-First outreach
+Performance Metrics,Expected Response Rate,20.0%,Based on Reddit engagement patterns,Optimize messaging for higher response
+Performance Metrics,Expected Conversion Rate,7.0%,Leads to paying customers,Focus on high-intent leads first

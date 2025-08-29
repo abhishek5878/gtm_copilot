@@ -1,0 +1,194 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-25T07:55:55.232582",
+    "total_budget": 50000,
+    "simulation_parameters": {
+      "num_simulations": 1000,
+      "time_horizon_days": 90
+    }
+  },
+  "scenarios": {
+    "conservative": {
+      "optimal_allocation": {
+        "reddit_ads": 12150.345290373354,
+        "google_ads": 12849.653587100824,
+        "linkedin_ads": 6.93690412710861e-05,
+        "content_marketing": 0.0025753284809734555,
+        "email_marketing": 24999.998793825795,
+        "seo": 0.0
+      },
+      "expected_return": 1389.3458001849012,
+      "weights": [
+        0.2430069058074671,
+        0.25699307174201647,
+        1.387380825421722e-09,
+        5.150656961946911e-08,
+        0.4999999758765159,
+        0.0
+      ],
+      "success": true
+    },
+    "balanced": {
+      "optimal_allocation": {
+        "reddit_ads": 11756.523142643822,
+        "google_ads": 13243.476491906842,
+        "linkedin_ads": 3.600540437384773e-05,
+        "content_marketing": 0.0008972676770018972,
+        "email_marketing": 24999.99955275497,
+        "seo": 0.0
+      },
+      "expected_return": 1387.388248104263,
+      "weights": [
+        0.23513046285287645,
+        0.26486952983813683,
+        7.201080874769547e-10,
+        1.7945353540037945e-08,
+        0.49999999105509935,
+        0.0
+      ],
+      "success": true
+    },
+    "aggressive": {
+      "optimal_allocation": {
+        "reddit_ads": 11866.242414078126,
+        "google_ads": 13133.758516710952,
+        "linkedin_ads": 0.0,
+        "content_marketing": 0.0,
+        "email_marketing": 25000.0,
+        "seo": 0.00020906694079234718
+      },
+      "expected_return": 1373.0823888323157,
+      "weights": [
+        0.2373248482815625,
+        0.26267517033421905,
+        0.0,
+        0.0,
+        0.5,
+        4.181338815846943e-09
+      ],
+      "success": true
+    },
+    "agency_first": {
+      "optimal_allocation": {
+        "reddit_ads": 20143.480850968055,
+        "google_ads": 24999.99997471655,
+        "linkedin_ads": 2.7141157125042635e-05,
+        "content_marketing": 3.281414678960601e-05,
+        "email_marketing": 4856.519134526253,
+        "seo": 0.0
+      },
+      "expected_return": 455.10284777291673,
+      "weights": [
+        0.4028696170193611,
+        0.499999999494331,
+        5.428231425008527e-10,
+        6.562829357921202e-10,
+        0.09713038269052506,
+        0.0
+      ],
+      "success": true
+    },
+    "saas_first": {
+      "optimal_allocation": {
+        "reddit_ads": 4066.901011006427,
+        "google_ads": 19141.473240057134,
+        "linkedin_ads": 0.0,
+        "content_marketing": 0.0,
+        "email_marketing": 25000.0,
+        "seo": 1791.6257666341962
+      },
+      "expected_return": 582.8837934937638,
+      "weights": [
+        0.08133802022012854,
+        0.38282946480114266,
+        0.0,
+        0.0,
+        0.5,
+        0.035832515332683924
+      ],
+      "success": true
+    },
+    "reddit_first": {
+      "optimal_allocation": {
+        "reddit_ads": 25000.0,
+        "google_ads": 24575.219472015262,
+        "linkedin_ads": 2.5234308381620096e-06,
+        "content_marketing": 0.0,
+        "email_marketing": 424.78056027750114,
+        "seo": 4.5239333876114215e-06
+      },
+      "expected_return": 575.5461185118552,
+      "weights": [
+        0.5,
+        0.4915043894403052,
+        5.046861676324019e-11,
+        0.0,
+        0.008495611205550023,
+        9.047866775222843e-11
+      ],
+      "success": true
+    }
+  },
+  "risk_analysis": {
+    "conservative": {
+      "expected_roi": 137.1625337954117,
+      "roi_volatility": 9.039519288683303,
+      "var_95": 122.65759529686646,
+      "max_drawdown": 0.0,
+      "sharpe_ratio": 15.17365353344921,
+      "probability_positive_roi": 1.0,
+      "expected_revenue": 6908126.7334296,
+      "revenue_volatility": 451975.9672906307
+    },
+    "balanced": {
+      "expected_roi": 136.79918887262878,
+      "roi_volatility": 9.078473606697735,
+      "var_95": 121.95833674386174,
+      "max_drawdown": 0.0,
+      "sharpe_ratio": 15.068523057852348,
+      "probability_positive_roi": 1.0,
+      "expected_revenue": 6889959.460247087,
+      "revenue_volatility": 453923.6814295574
+    },
+    "aggressive": {
+      "expected_roi": 136.87690969716908,
+      "roi_volatility": 9.142047115860521,
+      "var_95": 121.90054086007781,
+      "max_drawdown": 0.0,
+      "sharpe_ratio": 14.972238489090872,
+      "probability_positive_roi": 1.0,
+      "expected_revenue": 6893845.642018281,
+      "revenue_volatility": 457102.3662136436
+    },
+    "agency_first": {
+      "expected_roi": 36.89326914606923,
+      "roi_volatility": 1.8371225586745403,
+      "var_95": 34.00446889621166,
+      "max_drawdown": 0.0,
+      "sharpe_ratio": 20.0820946712925,
+      "probability_positive_roi": 1.0,
+      "expected_revenue": 1894663.4580676232,
+      "revenue_volatility": 91856.1279707747
+    },
+    "saas_first": {
+      "expected_roi": 137.714206693647,
+      "roi_volatility": 9.094687459399175,
+      "var_95": 123.02271740378953,
+      "max_drawdown": 0.0,
+      "sharpe_ratio": 15.142269298250831,
+      "probability_positive_roi": 1.0,
+      "expected_revenue": 6935710.33713728,
+      "revenue_volatility": 454734.37313091435
+    },
+    "reddit_first": {
+      "expected_roi": 16.21147167110541,
+      "roi_volatility": 0.9186168182829685,
+      "var_95": 14.770241588411364,
+      "max_drawdown": 0.0,
+      "sharpe_ratio": 17.64769743864157,
+      "probability_positive_roi": 1.0,
+      "expected_revenue": 860573.5842323721,
+      "revenue_volatility": 45930.84095028693
+    }
+  }
+}

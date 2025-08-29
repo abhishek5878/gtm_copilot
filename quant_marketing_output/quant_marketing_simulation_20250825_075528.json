@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "generated_at": "2025-08-25T07:55:28.120326",
+    "total_budget": 50000,
+    "simulation_parameters": {
+      "num_simulations": 10000,
+      "time_horizon_days": 90
+    }
+  },
+  "scenarios": {
+    "conservative": {
+      "optimal_allocation": {
+        "reddit_ads": 11871.95961397696,
+        "google_ads": 13128.040728011922,
+        "linkedin_ads": 0.0,
+        "content_marketing": 0.0,
+        "email_marketing": 25000.0,
+        "seo": 0.00010694293753666101
+      },
+      "expected_return": 1400.2063915572853,
+      "weights": 

@@ -1,0 +1,6 @@
+recommendation_type,scenario,recommendation,expected_impact,risk_level
+Primary Strategy,saas_first,Implement saas_first allocation strategy,13771.4% ROI,High
+Channel Allocation,saas_first,"Allocate $4,067 to reddit_ads",8.1% of budget,Medium
+Channel Allocation,saas_first,"Allocate $19,141 to google_ads",38.3% of budget,Medium
+Channel Allocation,saas_first,"Allocate $25,000 to email_marketing",50.0% of budget,Low
+Channel Allocation,saas_first,"Allocate $1,792 to seo",3.6% of budget,Low

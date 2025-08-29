@@ -1,0 +1,33 @@
+{
+  "workspace_id": "demo_workspace",
+  "name": "Demo Workspace",
+  "scoring_weights": {
+    "recency": 0.25,
+    "source_trust": 0.2,
+    "engagement_quality": 0.2,
+    "icp_fit": 0.2,
+    "cross_signal_boost": 0.15
+  },
+  "icp": {
+    "industry": "saas",
+    "size": "10-50",
+    "geo": "us",
+    "role": "revops",
+    "tech": [
+      "python",
+      "sql",
+      "salesforce"
+    ],
+    "price_band": "mid-market"
+  },
+  "sources": [
+    "reddit",
+    "jobs",
+    "news"
+  ],
+  "success_metrics": [
+    "meetings",
+    "signups",
+    "cac"
+  ]
+}

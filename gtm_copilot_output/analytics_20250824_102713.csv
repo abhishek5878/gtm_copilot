@@ -1,0 +1,12 @@
+metric_category,metric_name,value,focus_group,description,generated_at
+lead_analytics,total_leads,8,Agency-First,Total leads found for Agency-First,2025-08-24T10:27:13.075267
+lead_analytics,total_budget,80000,Agency-First,Total estimated budget for Agency-First,2025-08-24T10:27:13.075267
+lead_analytics,total_leads,8,SaaS-First,Total leads found for SaaS-First,2025-08-24T10:27:13.075267
+lead_analytics,total_budget,40000,SaaS-First,Total estimated budget for SaaS-First,2025-08-24T10:27:13.075267
+lead_analytics,total_leads,12,Reddit-First,Total leads found for Reddit-First,2025-08-24T10:27:13.075267
+lead_analytics,total_budget,6000,Reddit-First,Total estimated budget for Reddit-First,2025-08-24T10:27:13.075267
+performance_metrics,total_estimated_budget,126000,all,Overall total_estimated_budget,2025-08-24T10:27:13.075267
+performance_metrics,expected_response_rate,0.2,all,Overall expected_response_rate,2025-08-24T10:27:13.075267
+performance_metrics,expected_conversion_rate,0.07,all,Overall expected_conversion_rate,2025-08-24T10:27:13.075267
+performance_metrics,expected_deal_size,4500.0,all,Overall expected_deal_size,2025-08-24T10:27:13.075267
+performance_metrics,time_to_close_weeks,3.5,all,Overall time_to_close_weeks,2025-08-24T10:27:13.075267
